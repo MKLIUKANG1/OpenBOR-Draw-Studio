@@ -1,5 +1,5 @@
 # OpenBOR Draw Studio
-
+![Главный экран](docs/screenshot.png)
 > Рисуй HUD мышью. Копируй скрипт. Готово.
 
 **[Открыть в браузере](https://mkliukang1.github.io/openbor-draw-studio/)** · **[English version](README.md)**
