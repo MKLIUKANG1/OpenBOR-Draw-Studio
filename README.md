@@ -2,7 +2,7 @@
 ![Главный экран](docs/screenshot.png)
 > Draw your HUD with the mouse. Copy the script. Done.
 
-[![Live demo](https://img.shields.io/badge/demo-live-27d7f5?style=flat-square)](https://mkliukang1.github.io/openbor-draw-studio/)
+[![Live demo](https://img.shields.io/badge/demo-live-27d7f5?style=flat-square)](https://mkliukang1.github.io/OpenBOR-Draw-Studio/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-3dff9a?style=flat-square)](LICENSE)
 [![Single file](https://img.shields.io/badge/single--file-HTML-ffb320?style=flat-square)](index.html)
 [![No dependencies](https://img.shields.io/badge/dependencies-none-ff2e97?style=flat-square)]()
