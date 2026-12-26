@@ -10,7 +10,7 @@
 
 A free, single-file browser tool for laying out OpenBOR drawing primitives — `drawdot`, `drawline`, `drawbox` — visually, then copying production-ready OpenBOR script straight into your mod. No install, no build step, no dependencies: open one HTML file and draw.
 
-**[Live demo](https://mkliukang1.github.io/openbor-draw-studio/)** · **[Русская версия](README.ru.md)** · **[ChronoCrash resource](https://www.chronocrash.com/)**
+**[Live Demo](https://mkliukang1.github.io/OpenBOR-Draw-Studio/)** · **[Русская версия](README.ru.md)** · **[ChronoCrash resource](https://www.chronocrash.com/)**
 
 <!-- Add docs/screenshot.png and uncomment:
 <p align="center"><img src="docs/screenshot.png" alt="OpenBOR Draw Studio" width="900"></p>
