@@ -1,5 +1,5 @@
 # OpenBOR Draw Studio
-
+![Главный экран](docs/screenshot.png)
 > Draw your HUD with the mouse. Copy the script. Done.
 
 [![Live demo](https://img.shields.io/badge/demo-live-27d7f5?style=flat-square)](https://mkliukang1.github.io/openbor-draw-studio/)
