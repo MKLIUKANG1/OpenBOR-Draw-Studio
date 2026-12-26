@@ -61,7 +61,7 @@ Two generated diagnostic scripts are built in:
 
 ## Quick start
 
-1. Open the [live demo](https://mkliukang1.github.io/openbor-draw-studio/) — or download `index.html` and open it locally.
+1. Open the [live demo](https://mkliukang1.github.io/OpenBOR-Draw-Studio/) — or download `index.html` and open it locally.
 2. Pick the Rectangle tool (`B`) and drag on the canvas; add lines and dots.
 3. Set colors, fill/outline and Z in the Properties panel.
 4. Press **Copy script** or download the `.c`.
