@@ -2,7 +2,7 @@
 ![Главный экран](docs/screenshot.png)
 > Рисуй HUD мышью. Копируй скрипт. Готово.
 
-**[Открыть в браузере](https://mkliukang1.github.io/openbor-draw-studio/)** · **[English version](README.md)**
+**[Открыть в браузере](https://mkliukang1.github.io/OpenBOR-Draw-Studio/)** · **[English version](README.md)**
 
 Бесплатный инструмент в одном HTML-файле: визуально расставляешь примитивы OpenBOR — `drawdot`, `drawline`, `drawbox` — и сразу получаешь готовый скрипт для мода. Без установки, без сборки, без зависимостей.
 
